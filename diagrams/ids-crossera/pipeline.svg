@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 632" width="1280" height="632" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/></marker></defs>
+<rect width="1280" height="632" fill="#0d1117"/>
+<rect x="640" y="248" width="608" height="176" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="656" y="272" font-size="13" font-weight="600" fill="#8b98a8">leakage seal: refitting the Preprocessor raises an error</text>
+<path d="M288 144 H352" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M600 144 H664" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M912 144 H976" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1128 192 V288" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1024 192 V222 Q1024 232 1014 232 H798 Q788 232 788 242 V288" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1128 384 V510 Q1128 520 1118 520 H912" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M788 384 V472" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M664 520 H600" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M352 520 H288" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="96" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="164" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">raw data</text>
+<text x="164" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">UNSW-NB15: 175,341 + 82,332</text>
+<text x="164" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">TON_IoT: 211,043 rows</text>
+<rect x="352" y="96" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="476" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">align the schemas</text>
+<text x="476" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">8 shared concepts</text>
+<text x="476" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">rates derived on both sides</text>
+<rect x="664" y="96" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="788" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">preprocess</text>
+<text x="788" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">fit on the 2015 train fold</text>
+<text x="788" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">22 features</text>
+<rect x="976" y="96" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="1100" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">six models</text>
+<text x="1100" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">4 library, 2 numpy from scratch</text>
+<text x="1100" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">class weights on all six</text>
+<rect x="976" y="288" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="1100" y="322" text-anchor="middle" font-size="15" fill="#e6edf3">evaluate (RQ1)</text>
+<text x="1100" y="344" text-anchor="middle" font-size="13" fill="#8b98a8">both regimes</text>
+<text x="1100" y="364" text-anchor="middle" font-size="13" fill="#8b98a8">plus two ablations</text>
+<rect x="664" y="288" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="788" y="322" text-anchor="middle" font-size="15" fill="#e6edf3">transfer (RQ2)</text>
+<text x="788" y="344" text-anchor="middle" font-size="13" fill="#8b98a8">fine-tune on 1% to 100%</text>
+<text x="788" y="364" text-anchor="middle" font-size="13" fill="#8b98a8">of the TON_IoT pool</text>
+<rect x="664" y="472" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="788" y="506" text-anchor="middle" font-size="15" fill="#e6edf3">run log</text>
+<text x="788" y="528" text-anchor="middle" font-size="13" fill="#8b98a8">metrics.csv: 73 rows</text>
+<text x="788" y="548" text-anchor="middle" font-size="13" fill="#8b98a8">plus 3 sidecar files</text>
+<rect x="352" y="472" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="476" y="506" text-anchor="middle" font-size="15" fill="#e6edf3">plots</text>
+<text x="476" y="528" text-anchor="middle" font-size="13" fill="#8b98a8">read-only: reads the log,</text>
+<text x="476" y="548" text-anchor="middle" font-size="13" fill="#8b98a8">re-derives nothing</text>
+<rect x="40" y="472" width="248" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="164" y="506" text-anchor="middle" font-size="15" fill="#e6edf3">seven figures</text>
+<text x="164" y="528" text-anchor="middle" font-size="13" fill="#8b98a8">each caption names</text>
+<text x="164" y="548" text-anchor="middle" font-size="13" fill="#8b98a8">the log rows it drew</text>
+<text x="40" y="312" font-size="13" fill="#8b98a8">./run.sh runs every stage in order.</text>
+<text x="40" y="332" font-size="13" fill="#8b98a8">One seed, 42, everywhere.</text>
+<text x="40" y="352" font-size="13" fill="#8b98a8">A second run leaves every</text>
+<text x="40" y="372" font-size="13" fill="#8b98a8">committed file byte-identical.</text>
+</svg>

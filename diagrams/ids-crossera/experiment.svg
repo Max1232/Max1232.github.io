@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 608" width="1280" height="608" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/></marker></defs>
+<rect width="1280" height="608" fill="#0d1117"/>
+<rect x="24" y="48" width="360" height="480" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="72" font-size="13" font-weight="600" fill="#8b98a8">2015 era: UNSW-NB15</text>
+<rect x="896" y="48" width="360" height="480" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="912" y="72" font-size="13" font-weight="600" fill="#8b98a8">2019–20 era: TON_IoT</text>
+<path d="M360 136 H480" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M480 160 H434 Q424 160 424 170 V294 Q424 304 414 304 H360" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M784 136 H920" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M632 176 V280" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M920 304 H784" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M784 464 H920" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1068 176 V264" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1216 136 H1226 Q1236 136 1236 146 V454 Q1236 464 1226 464 H1216" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="48" y="96" width="312" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="204" y="132" text-anchor="middle" font-size="15" fill="#e6edf3">train fold: 140,272 rows</text>
+<text x="204" y="154" text-anchor="middle" font-size="13" fill="#8b98a8">80% of the training partition</text>
+<rect x="48" y="264" width="312" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="204" y="300" text-anchor="middle" font-size="15" fill="#e6edf3">test partition: 82,332 rows</text>
+<text x="204" y="322" text-anchor="middle" font-size="13" fill="#8b98a8">55.06% attack</text>
+<rect x="48" y="424" width="312" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="204" y="460" text-anchor="middle" font-size="15" fill="#e6edf3">validation fold: 35,069 rows</text>
+<text x="204" y="482" text-anchor="middle" font-size="13" fill="#8b98a8">tunes settings, then they lock</text>
+<rect x="480" y="96" width="304" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="632" y="132" text-anchor="middle" font-size="15" fill="#e6edf3">Preprocessor + six models</text>
+<text x="632" y="154" text-anchor="middle" font-size="13" fill="#8b98a8">fit once, on the train fold only</text>
+<rect x="480" y="280" width="304" height="208" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="632" y="350" text-anchor="middle" font-size="15" fill="#e6edf3">the same six models</text>
+<text x="632" y="372" text-anchor="middle" font-size="13" fill="#8b98a8">fine-tuned on one budget</text>
+<text x="632" y="392" text-anchor="middle" font-size="13" fill="#8b98a8">of TON_IoT flows</text>
+<text x="632" y="412" text-anchor="middle" font-size="13" fill="#8b98a8"></text>
+<text x="632" y="432" text-anchor="middle" font-size="13" fill="#8b98a8">the Preprocessor stays frozen</text>
+<rect x="920" y="96" width="296" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="1068" y="132" text-anchor="middle" font-size="15" fill="#e6edf3">all 211,043 rows</text>
+<text x="1068" y="154" text-anchor="middle" font-size="13" fill="#8b98a8">76.31% attack</text>
+<rect x="920" y="264" width="296" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="1068" y="300" text-anchor="middle" font-size="15" fill="#e6edf3">fine-tune pool: 105,522 rows</text>
+<text x="1068" y="322" text-anchor="middle" font-size="13" fill="#8b98a8">budgets: 1%, 5%, 10%, 25%, all</text>
+<rect x="920" y="424" width="296" height="80" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
+<text x="1068" y="460" text-anchor="middle" font-size="15" fill="#e6edf3">frozen test half: 105,521 rows</text>
+<text x="1068" y="482" text-anchor="middle" font-size="13" fill="#8b98a8">same 76.31% attack</text>
+<rect x="404" y="114" width="32" height="20" fill="#0d1117"/>
+<text x="420" y="128" text-anchor="middle" font-size="12" fill="#8b98a8">fit</text>
+<rect x="426" y="222" width="151" height="20" fill="#0d1117"/>
+<text x="432" y="236" text-anchor="start" font-size="12" fill="#8b98a8">in-distribution score</text>
+<rect x="796" y="114" width="111" height="20" fill="#0d1117"/>
+<text x="852" y="128" text-anchor="middle" font-size="12" fill="#8b98a8">zero-shot (RQ1)</text>
+<rect x="634" y="222" width="78" height="20" fill="#0d1117"/>
+<text x="640" y="236" text-anchor="start" font-size="12" fill="#8b98a8">start from</text>
+<rect x="796" y="282" width="111" height="20" fill="#0d1117"/>
+<text x="852" y="296" text-anchor="middle" font-size="12" fill="#8b98a8">fine-tune (RQ2)</text>
+<rect x="800" y="442" width="104" height="20" fill="#0d1117"/>
+<text x="852" y="456" text-anchor="middle" font-size="12" fill="#8b98a8">recovery score</text>
+<rect x="1070" y="210" width="157" height="20" fill="#0d1117"/>
+<text x="1076" y="224" text-anchor="start" font-size="12" fill="#8b98a8">split once, stratified</text>
+<text x="24" y="568" font-size="13" fill="#8b98a8">Seed 42 for every split. Scoring never fits anything: the only TON_IoT rows a model learns from are the fine-tune draws.</text>
+</svg>
