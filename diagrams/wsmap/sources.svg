@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 656" width="1280" height="656" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/></marker></defs>
-<rect width="1280" height="656" fill="#0d1117"/>
-<rect x="24" y="48" width="368" height="544" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="40" y="72" font-size="13" font-weight="600" fill="#8b98a8">read from other programs</text>
-<rect x="424" y="48" width="832" height="544" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="440" y="72" font-size="13" font-weight="600" fill="#8b98a8">wsmap</text>
-<path d="M368 144 H464" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M368 264 H464" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M368 384 H464" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M368 504 H464" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M704 248 H752" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M960 232 H974 Q984 232 984 222 V154 Q984 144 994 144 H1008" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M960 264 H974 Q984 264 984 274 V342 Q984 352 994 352 H1008" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M752 496 H704" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="48" y="96" width="320" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="208" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">window manager</text>
-<text x="208" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">Cinnamon, read with libwnck</text>
-<text x="208" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">workspaces, windows, PIDs</text>
-<rect x="48" y="216" width="320" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="208" y="250" text-anchor="middle" font-size="15" fill="#e6edf3">tmux server</text>
-<text x="208" y="272" text-anchor="middle" font-size="13" fill="#8b98a8">sessions, tabs and panes</text>
-<text x="208" y="292" text-anchor="middle" font-size="13" fill="#8b98a8">and each client's PID</text>
-<rect x="48" y="336" width="320" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="208" y="370" text-anchor="middle" font-size="15" fill="#e6edf3">Claude Code session files</text>
-<text x="208" y="392" text-anchor="middle" font-size="13" fill="#8b98a8">one per running session</text>
-<text x="208" y="412" text-anchor="middle" font-size="13" fill="#8b98a8">name, status, tmux pane</text>
-<rect x="48" y="456" width="320" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="208" y="490" text-anchor="middle" font-size="15" fill="#e6edf3">process table</text>
-<text x="208" y="512" text-anchor="middle" font-size="13" fill="#8b98a8">each process's parent</text>
-<text x="208" y="532" text-anchor="middle" font-size="13" fill="#8b98a8">links a tmux client to its window</text>
-<rect x="464" y="96" width="240" height="456" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="584" y="290" text-anchor="middle" font-size="15" fill="#e6edf3">collect.py</text>
-<text x="584" y="312" text-anchor="middle" font-size="13" fill="#8b98a8">one snapshot</text>
-<text x="584" y="332" text-anchor="middle" font-size="13" fill="#8b98a8">as plain JSON</text>
-<text x="584" y="352" text-anchor="middle" font-size="13" fill="#8b98a8"></text>
-<text x="584" y="372" text-anchor="middle" font-size="13" fill="#8b98a8">taken on each refresh</text>
-<rect x="752" y="200" width="208" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="856" y="234" text-anchor="middle" font-size="15" fill="#e6edf3">model.py</text>
-<text x="856" y="256" text-anchor="middle" font-size="13" fill="#8b98a8">snapshot to tree</text>
-<text x="856" y="276" text-anchor="middle" font-size="13" fill="#8b98a8">pure functions</text>
-<rect x="1008" y="96" width="224" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="1120" y="130" text-anchor="middle" font-size="15" fill="#e6edf3">desktop list</text>
-<text x="1120" y="152" text-anchor="middle" font-size="13" fill="#8b98a8">widget.py, GTK 3</text>
-<text x="1120" y="172" text-anchor="middle" font-size="13" fill="#8b98a8">left edge of the screen</text>
-<rect x="1008" y="304" width="224" height="96" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="1120" y="348" text-anchor="middle" font-size="15" fill="#e6edf3">terminal tree</text>
-<text x="1120" y="370" text-anchor="middle" font-size="13" fill="#8b98a8">wsmap prints it once</text>
-<rect x="752" y="440" width="480" height="112" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="992" y="472" text-anchor="middle" font-size="15" fill="#e6edf3">refresh triggers</text>
-<text x="992" y="494" text-anchor="middle" font-size="13" fill="#8b98a8">window signals, a watch on the session files,</text>
-<text x="992" y="514" text-anchor="middle" font-size="13" fill="#8b98a8">tmux hooks that touch a file, a 30 s safety net.</text>
-<text x="992" y="534" text-anchor="middle" font-size="13" fill="#8b98a8">Bursts merge into one refresh per 300 ms.</text>
-<text x="24" y="624" font-size="13" fill="#8b98a8">Everything runs on one desktop and nothing leaves the machine. The list's actions write back to tmux and the window manager: see the architecture diagram.</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6b450"/></marker></defs>
+<rect width="1280" height="656" fill="#1d1f21"/>
+<rect x="24" y="48" width="368" height="544" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="72" font-size="13" font-weight="600" fill="#9a9ea2">read from other programs</text>
+<rect x="424" y="48" width="832" height="544" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="440" y="72" font-size="13" font-weight="600" fill="#9a9ea2">wsmap</text>
+<path d="M368 144 H464" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M368 264 H464" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M368 384 H464" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M368 504 H464" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M704 248 H752" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M960 232 H974 Q984 232 984 222 V154 Q984 144 994 144 H1008" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M960 264 H974 Q984 264 984 274 V342 Q984 352 994 352 H1008" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M752 496 H704" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="48" y="96" width="320" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="208" y="130" text-anchor="middle" font-size="15" fill="#e6e6e3">window manager</text>
+<text x="208" y="152" text-anchor="middle" font-size="13" fill="#9a9ea2">Cinnamon, read with libwnck</text>
+<text x="208" y="172" text-anchor="middle" font-size="13" fill="#9a9ea2">workspaces, windows, PIDs</text>
+<rect x="48" y="216" width="320" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="208" y="250" text-anchor="middle" font-size="15" fill="#e6e6e3">tmux server</text>
+<text x="208" y="272" text-anchor="middle" font-size="13" fill="#9a9ea2">sessions, tabs and panes</text>
+<text x="208" y="292" text-anchor="middle" font-size="13" fill="#9a9ea2">and each client's PID</text>
+<rect x="48" y="336" width="320" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="208" y="370" text-anchor="middle" font-size="15" fill="#e6e6e3">Claude Code session files</text>
+<text x="208" y="392" text-anchor="middle" font-size="13" fill="#9a9ea2">one per running session</text>
+<text x="208" y="412" text-anchor="middle" font-size="13" fill="#9a9ea2">name, status, tmux pane</text>
+<rect x="48" y="456" width="320" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="208" y="490" text-anchor="middle" font-size="15" fill="#e6e6e3">process table</text>
+<text x="208" y="512" text-anchor="middle" font-size="13" fill="#9a9ea2">each process's parent</text>
+<text x="208" y="532" text-anchor="middle" font-size="13" fill="#9a9ea2">links a tmux client to its window</text>
+<rect x="464" y="96" width="240" height="456" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="584" y="290" text-anchor="middle" font-size="15" fill="#e6e6e3">collect.py</text>
+<text x="584" y="312" text-anchor="middle" font-size="13" fill="#9a9ea2">one snapshot</text>
+<text x="584" y="332" text-anchor="middle" font-size="13" fill="#9a9ea2">as plain JSON</text>
+<text x="584" y="352" text-anchor="middle" font-size="13" fill="#9a9ea2"></text>
+<text x="584" y="372" text-anchor="middle" font-size="13" fill="#9a9ea2">taken on each refresh</text>
+<rect x="752" y="200" width="208" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="856" y="234" text-anchor="middle" font-size="15" fill="#e6e6e3">model.py</text>
+<text x="856" y="256" text-anchor="middle" font-size="13" fill="#9a9ea2">snapshot to tree</text>
+<text x="856" y="276" text-anchor="middle" font-size="13" fill="#9a9ea2">pure functions</text>
+<rect x="1008" y="96" width="224" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1120" y="130" text-anchor="middle" font-size="15" fill="#e6e6e3">desktop list</text>
+<text x="1120" y="152" text-anchor="middle" font-size="13" fill="#9a9ea2">widget.py, GTK 3</text>
+<text x="1120" y="172" text-anchor="middle" font-size="13" fill="#9a9ea2">left edge of the screen</text>
+<rect x="1008" y="304" width="224" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1120" y="348" text-anchor="middle" font-size="15" fill="#e6e6e3">terminal tree</text>
+<text x="1120" y="370" text-anchor="middle" font-size="13" fill="#9a9ea2">wsmap prints it once</text>
+<rect x="752" y="440" width="480" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="992" y="472" text-anchor="middle" font-size="15" fill="#e6e6e3">refresh triggers</text>
+<text x="992" y="494" text-anchor="middle" font-size="13" fill="#9a9ea2">window signals, a watch on the session files,</text>
+<text x="992" y="514" text-anchor="middle" font-size="13" fill="#9a9ea2">tmux hooks that touch a file, a 30 s safety net.</text>
+<text x="992" y="534" text-anchor="middle" font-size="13" fill="#9a9ea2">Bursts merge into one refresh per 300 ms.</text>
+<text x="24" y="624" font-size="13" fill="#9a9ea2">Everything runs on one desktop and nothing leaves the machine. The list's actions write back to tmux and the window manager: see the architecture diagram.</text>
 </svg>

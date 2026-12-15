@@ -1,82 +1,82 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 664" width="1280" height="664" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/></marker></defs>
-<rect width="1280" height="664" fill="#0d1117"/>
-<rect x="24" y="48" width="192" height="592" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="40" y="72" font-size="13" font-weight="600" fill="#8b98a8">Clients</text>
-<rect x="400" y="48" width="608" height="592" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="416" y="72" font-size="13" font-weight="600" fill="#8b98a8">home server: firewall, key-only SSH, fail2ban</text>
-<rect x="696" y="168" width="288" height="352" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="712" y="192" font-size="13" font-weight="600" fill="#8b98a8">encrypted backup disk (LUKS)</text>
-<rect x="1064" y="48" width="192" height="592" rx="14" fill="none" stroke="#232c38" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="1080" y="72" font-size="13" font-weight="600" fill="#8b98a8">Internet</text>
-<path d="M192 128 H424" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 128 H720" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M960 128 H1088" fill="none" stroke="#38bdf8" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
-<path d="M192 240 H424" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 232 H720" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 256 H662 Q672 256 672 266 V326 Q672 336 682 336 H720" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M192 352 H424" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 360 H720" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M192 464 H424" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 464 H720" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M192 576 H424" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M624 576 H1088" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="48" y="96" width="144" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="120" y="133" text-anchor="middle" font-size="15" fill="#e6edf3">LAN clients</text>
-<rect x="48" y="208" width="144" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="120" y="245" text-anchor="middle" font-size="15" fill="#e6edf3">laptop</text>
-<rect x="48" y="320" width="144" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="120" y="357" text-anchor="middle" font-size="15" fill="#e6edf3">TV</text>
-<rect x="48" y="432" width="144" height="176" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="120" y="516" text-anchor="middle" font-size="15" fill="#e6edf3">phone</text>
-<text x="120" y="535" text-anchor="middle" font-size="13" fill="#8b98a8">on Tailscale</text>
-<rect x="424" y="96" width="200" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="524" y="124" text-anchor="middle" font-size="15" fill="#e6edf3">DNS filter</text>
-<text x="524" y="143" text-anchor="middle" font-size="13" fill="#8b98a8">Pi-hole</text>
-<rect x="424" y="208" width="200" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="524" y="245" text-anchor="middle" font-size="15" fill="#e6edf3">SSH / SFTP</text>
-<rect x="424" y="320" width="200" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="524" y="348" text-anchor="middle" font-size="15" fill="#e6edf3">media server</text>
-<text x="524" y="367" text-anchor="middle" font-size="13" fill="#8b98a8">minidlna</text>
-<rect x="424" y="432" width="200" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="524" y="460" text-anchor="middle" font-size="15" fill="#e6edf3">recipe server</text>
-<text x="524" y="479" text-anchor="middle" font-size="13" fill="#8b98a8">CookLang</text>
-<rect x="424" y="544" width="200" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="524" y="572" text-anchor="middle" font-size="15" fill="#e6edf3">Tailscale exit node</text>
-<text x="524" y="591" text-anchor="middle" font-size="13" fill="#8b98a8">+ WireGuard tunnel</text>
-<rect x="720" y="96" width="240" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="840" y="124" text-anchor="middle" font-size="15" fill="#e6edf3">DNS forwarder</text>
-<text x="840" y="143" text-anchor="middle" font-size="13" fill="#8b98a8">unbound, DNSSEC</text>
-<rect x="720" y="208" width="240" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="840" y="236" text-anchor="middle" font-size="15" fill="#e6edf3">vault backups</text>
-<text x="840" y="255" text-anchor="middle" font-size="13" fill="#8b98a8">hourly · nightly · fortnightly</text>
-<rect x="720" y="320" width="240" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="840" y="357" text-anchor="middle" font-size="15" fill="#e6edf3">media library</text>
-<rect x="720" y="432" width="240" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="840" y="469" text-anchor="middle" font-size="15" fill="#e6edf3">recipes</text>
-<rect x="1088" y="96" width="144" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="1160" y="133" text-anchor="middle" font-size="15" fill="#e6edf3">Quad9 resolver</text>
-<rect x="1088" y="544" width="144" height="64" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="1160" y="572" text-anchor="middle" font-size="15" fill="#e6edf3">VPN exit</text>
-<text x="1160" y="591" text-anchor="middle" font-size="13" fill="#8b98a8">commercial VPN</text>
-<rect x="294.4" y="107" width="27.2" height="18" fill="#0d1117"/>
-<text x="308" y="120" text-anchor="middle" font-size="12" fill="#8b98a8">DNS</text>
-<rect x="645.6" y="107" width="52.8" height="18" fill="#0d1117"/>
-<text x="672" y="120" text-anchor="middle" font-size="12" fill="#8b98a8">allowed</text>
-<rect x="981.6" y="107" width="84.8" height="18" fill="#0d1117"/>
-<text x="1024" y="120" text-anchor="middle" font-size="12" fill="#8b98a8">DNS over TLS</text>
-<rect x="246.4" y="187" width="123.2" height="18" fill="#0d1117"/>
-<text x="308" y="200" text-anchor="middle" font-size="12" fill="#8b98a8">SSH: vault backups</text>
-<rect x="211.2" y="203" width="193.6" height="18" fill="#0d1117"/>
-<text x="308" y="216" text-anchor="middle" font-size="12" fill="#8b98a8">LAN first, Tailscale fallback</text>
-<rect x="252.8" y="219" width="110.4" height="18" fill="#0d1117"/>
-<text x="308" y="232" text-anchor="middle" font-size="12" fill="#8b98a8">SFTP: add movies</text>
-<rect x="227.2" y="331" width="161.6" height="18" fill="#0d1117"/>
-<text x="308" y="344" text-anchor="middle" font-size="12" fill="#8b98a8">streams (DLNA, LAN only)</text>
-<rect x="265.6" y="443" width="84.8" height="18" fill="#0d1117"/>
-<text x="308" y="456" text-anchor="middle" font-size="12" fill="#8b98a8">tailnet only</text>
-<rect x="252.8" y="555" width="110.4" height="18" fill="#0d1117"/>
-<text x="308" y="568" text-anchor="middle" font-size="12" fill="#8b98a8">opt-in exit node</text>
-<rect x="800.8" y="555" width="110.4" height="18" fill="#0d1117"/>
-<text x="856" y="568" text-anchor="middle" font-size="12" fill="#8b98a8">WireGuard tunnel</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6b450"/></marker></defs>
+<rect width="1280" height="664" fill="#1d1f21"/>
+<rect x="24" y="48" width="192" height="592" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="72" font-size="13" font-weight="600" fill="#9a9ea2">Clients</text>
+<rect x="400" y="48" width="608" height="592" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="416" y="72" font-size="13" font-weight="600" fill="#9a9ea2">home server: firewall, key-only SSH, fail2ban</text>
+<rect x="696" y="168" width="288" height="352" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="712" y="192" font-size="13" font-weight="600" fill="#9a9ea2">encrypted backup disk (LUKS)</text>
+<rect x="1064" y="48" width="192" height="592" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="1080" y="72" font-size="13" font-weight="600" fill="#9a9ea2">Internet</text>
+<path d="M192 128 H424" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 128 H720" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M960 128 H1088" fill="none" stroke="#e6b450" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M192 240 H424" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 232 H720" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 256 H662 Q672 256 672 266 V326 Q672 336 682 336 H720" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M192 352 H424" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 360 H720" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M192 464 H424" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 464 H720" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M192 576 H424" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M624 576 H1088" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="48" y="96" width="144" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="120" y="133" text-anchor="middle" font-size="15" fill="#e6e6e3">LAN clients</text>
+<rect x="48" y="208" width="144" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="120" y="245" text-anchor="middle" font-size="15" fill="#e6e6e3">laptop</text>
+<rect x="48" y="320" width="144" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="120" y="357" text-anchor="middle" font-size="15" fill="#e6e6e3">TV</text>
+<rect x="48" y="432" width="144" height="176" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="120" y="516" text-anchor="middle" font-size="15" fill="#e6e6e3">phone</text>
+<text x="120" y="535" text-anchor="middle" font-size="13" fill="#9a9ea2">on Tailscale</text>
+<rect x="424" y="96" width="200" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="524" y="124" text-anchor="middle" font-size="15" fill="#e6e6e3">DNS filter</text>
+<text x="524" y="143" text-anchor="middle" font-size="13" fill="#9a9ea2">Pi-hole</text>
+<rect x="424" y="208" width="200" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="524" y="245" text-anchor="middle" font-size="15" fill="#e6e6e3">SSH / SFTP</text>
+<rect x="424" y="320" width="200" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="524" y="348" text-anchor="middle" font-size="15" fill="#e6e6e3">media server</text>
+<text x="524" y="367" text-anchor="middle" font-size="13" fill="#9a9ea2">minidlna</text>
+<rect x="424" y="432" width="200" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="524" y="460" text-anchor="middle" font-size="15" fill="#e6e6e3">recipe server</text>
+<text x="524" y="479" text-anchor="middle" font-size="13" fill="#9a9ea2">CookLang</text>
+<rect x="424" y="544" width="200" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="524" y="572" text-anchor="middle" font-size="15" fill="#e6e6e3">Tailscale exit node</text>
+<text x="524" y="591" text-anchor="middle" font-size="13" fill="#9a9ea2">+ WireGuard tunnel</text>
+<rect x="720" y="96" width="240" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="840" y="124" text-anchor="middle" font-size="15" fill="#e6e6e3">DNS forwarder</text>
+<text x="840" y="143" text-anchor="middle" font-size="13" fill="#9a9ea2">unbound, DNSSEC</text>
+<rect x="720" y="208" width="240" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="840" y="236" text-anchor="middle" font-size="15" fill="#e6e6e3">vault backups</text>
+<text x="840" y="255" text-anchor="middle" font-size="13" fill="#9a9ea2">hourly · nightly · fortnightly</text>
+<rect x="720" y="320" width="240" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="840" y="357" text-anchor="middle" font-size="15" fill="#e6e6e3">media library</text>
+<rect x="720" y="432" width="240" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="840" y="469" text-anchor="middle" font-size="15" fill="#e6e6e3">recipes</text>
+<rect x="1088" y="96" width="144" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1160" y="133" text-anchor="middle" font-size="15" fill="#e6e6e3">Quad9 resolver</text>
+<rect x="1088" y="544" width="144" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1160" y="572" text-anchor="middle" font-size="15" fill="#e6e6e3">VPN exit</text>
+<text x="1160" y="591" text-anchor="middle" font-size="13" fill="#9a9ea2">commercial VPN</text>
+<rect x="294.4" y="107" width="27.2" height="18" fill="#1d1f21"/>
+<text x="308" y="120" text-anchor="middle" font-size="12" fill="#9a9ea2">DNS</text>
+<rect x="645.6" y="107" width="52.8" height="18" fill="#1d1f21"/>
+<text x="672" y="120" text-anchor="middle" font-size="12" fill="#9a9ea2">allowed</text>
+<rect x="981.6" y="107" width="84.8" height="18" fill="#1d1f21"/>
+<text x="1024" y="120" text-anchor="middle" font-size="12" fill="#9a9ea2">DNS over TLS</text>
+<rect x="246.4" y="187" width="123.2" height="18" fill="#1d1f21"/>
+<text x="308" y="200" text-anchor="middle" font-size="12" fill="#9a9ea2">SSH: vault backups</text>
+<rect x="211.2" y="203" width="193.6" height="18" fill="#1d1f21"/>
+<text x="308" y="216" text-anchor="middle" font-size="12" fill="#9a9ea2">LAN first, Tailscale fallback</text>
+<rect x="252.8" y="219" width="110.4" height="18" fill="#1d1f21"/>
+<text x="308" y="232" text-anchor="middle" font-size="12" fill="#9a9ea2">SFTP: add movies</text>
+<rect x="227.2" y="331" width="161.6" height="18" fill="#1d1f21"/>
+<text x="308" y="344" text-anchor="middle" font-size="12" fill="#9a9ea2">streams (DLNA, LAN only)</text>
+<rect x="265.6" y="443" width="84.8" height="18" fill="#1d1f21"/>
+<text x="308" y="456" text-anchor="middle" font-size="12" fill="#9a9ea2">tailnet only</text>
+<rect x="252.8" y="555" width="110.4" height="18" fill="#1d1f21"/>
+<text x="308" y="568" text-anchor="middle" font-size="12" fill="#9a9ea2">opt-in exit node</text>
+<rect x="800.8" y="555" width="110.4" height="18" fill="#1d1f21"/>
+<text x="856" y="568" text-anchor="middle" font-size="12" fill="#9a9ea2">WireGuard tunnel</text>
 </svg>

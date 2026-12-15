@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 672" width="1280" height="672" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
-<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#38bdf8"/></marker></defs>
-<rect width="1280" height="672" fill="#0d1117"/>
-<path d="M632 140 H680" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M176 184 V272" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M496 184 V272" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M816 184 V272" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M1136 184 V272" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M176 472 V376" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M496 376 V472" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M816 376 V472" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<path d="M1136 376 V472" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr)"/>
-<rect x="40" y="96" width="592" height="88" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="336" y="126" text-anchor="middle" font-size="15" fill="#e6edf3">desktop list: widget.py</text>
-<text x="336" y="148" text-anchor="middle" font-size="13" fill="#8b98a8">a GTK 3 window on the left edge, on every workspace</text>
-<text x="336" y="168" text-anchor="middle" font-size="13" fill="#8b98a8">runs save, restore, park and unpark as child processes</text>
-<rect x="680" y="96" width="592" height="88" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="976" y="126" text-anchor="middle" font-size="15" fill="#e6edf3">terminal: cli.py</text>
-<text x="976" y="148" text-anchor="middle" font-size="13" fill="#8b98a8">wsmap, save, restore, park, unpark, forget</text>
-<text x="976" y="168" text-anchor="middle" font-size="13" fill="#8b98a8">a systemd timer runs save --auto every 15 minutes</text>
-<rect x="40" y="272" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="176" y="310" text-anchor="middle" font-size="15" fill="#e6edf3">collect.py, model.py</text>
-<text x="176" y="332" text-anchor="middle" font-size="13" fill="#8b98a8">snapshot, then tree</text>
-<text x="176" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">pure functions, tested</text>
-<rect x="360" y="272" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="496" y="310" text-anchor="middle" font-size="15" fill="#e6edf3">actions.py</text>
-<text x="496" y="332" text-anchor="middle" font-size="13" fill="#8b98a8">focus, rename, move</text>
-<text x="496" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">attach, kill</text>
-<rect x="680" y="272" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="816" y="310" text-anchor="middle" font-size="15" fill="#e6edf3">saverestore.py</text>
-<text x="816" y="332" text-anchor="middle" font-size="13" fill="#8b98a8">workspaces, tmux and Claude sessions</text>
-<text x="816" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">tmux-resurrect + claude --resume</text>
-<rect x="1000" y="272" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="1136" y="310" text-anchor="middle" font-size="15" fill="#e6edf3">park.py</text>
-<text x="1136" y="332" text-anchor="middle" font-size="13" fill="#8b98a8">one tmux session</text>
-<text x="1136" y="352" text-anchor="middle" font-size="13" fill="#8b98a8">park, unpark, forget</text>
-<rect x="40" y="472" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="176" y="510" text-anchor="middle" font-size="15" fill="#e6edf3">the desktop, read-only</text>
-<text x="176" y="532" text-anchor="middle" font-size="13" fill="#8b98a8">window manager, tmux,</text>
-<text x="176" y="552" text-anchor="middle" font-size="13" fill="#8b98a8">session files, process table</text>
-<rect x="360" y="472" width="272" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="496" y="510" text-anchor="middle" font-size="15" fill="#e6edf3">tmux and the window manager</text>
-<text x="496" y="532" text-anchor="middle" font-size="13" fill="#8b98a8">tmux commands</text>
-<text x="496" y="552" text-anchor="middle" font-size="13" fill="#8b98a8">libwnck calls</text>
-<rect x="680" y="472" width="592" height="104" rx="10" fill="#151b23" stroke="#232c38" stroke-width="1"/>
-<text x="976" y="510" text-anchor="middle" font-size="15" fill="#e6edf3">state files</text>
-<text x="976" y="532" text-anchor="middle" font-size="13" fill="#8b98a8">save.json, save-tmux.txt, parked.json, names.json</text>
-<text x="976" y="552" text-anchor="middle" font-size="13" fill="#8b98a8">each JSON file is written to a temp file, then renamed</text>
-<text x="40" y="632" font-size="13" fill="#8b98a8">park.py and saverestore.py also run tmux commands themselves and call actions.py to open, move and close windows. Arrows show which way data moves.</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6b450"/></marker></defs>
+<rect width="1280" height="672" fill="#1d1f21"/>
+<path d="M632 140 H680" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M176 184 V272" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M496 184 V272" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M816 184 V272" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1136 184 V272" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M176 472 V376" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M496 376 V472" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M816 376 V472" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1136 376 V472" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="40" y="96" width="592" height="88" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="336" y="126" text-anchor="middle" font-size="15" fill="#e6e6e3">desktop list: widget.py</text>
+<text x="336" y="148" text-anchor="middle" font-size="13" fill="#9a9ea2">a GTK 3 window on the left edge, on every workspace</text>
+<text x="336" y="168" text-anchor="middle" font-size="13" fill="#9a9ea2">runs save, restore, park and unpark as child processes</text>
+<rect x="680" y="96" width="592" height="88" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="976" y="126" text-anchor="middle" font-size="15" fill="#e6e6e3">terminal: cli.py</text>
+<text x="976" y="148" text-anchor="middle" font-size="13" fill="#9a9ea2">wsmap, save, restore, park, unpark, forget</text>
+<text x="976" y="168" text-anchor="middle" font-size="13" fill="#9a9ea2">a systemd timer runs save --auto every 15 minutes</text>
+<rect x="40" y="272" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="176" y="310" text-anchor="middle" font-size="15" fill="#e6e6e3">collect.py, model.py</text>
+<text x="176" y="332" text-anchor="middle" font-size="13" fill="#9a9ea2">snapshot, then tree</text>
+<text x="176" y="352" text-anchor="middle" font-size="13" fill="#9a9ea2">pure functions, tested</text>
+<rect x="360" y="272" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="496" y="310" text-anchor="middle" font-size="15" fill="#e6e6e3">actions.py</text>
+<text x="496" y="332" text-anchor="middle" font-size="13" fill="#9a9ea2">focus, rename, move</text>
+<text x="496" y="352" text-anchor="middle" font-size="13" fill="#9a9ea2">attach, kill</text>
+<rect x="680" y="272" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="816" y="310" text-anchor="middle" font-size="15" fill="#e6e6e3">saverestore.py</text>
+<text x="816" y="332" text-anchor="middle" font-size="13" fill="#9a9ea2">workspaces, tmux and Claude sessions</text>
+<text x="816" y="352" text-anchor="middle" font-size="13" fill="#9a9ea2">tmux-resurrect + claude --resume</text>
+<rect x="1000" y="272" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1136" y="310" text-anchor="middle" font-size="15" fill="#e6e6e3">park.py</text>
+<text x="1136" y="332" text-anchor="middle" font-size="13" fill="#9a9ea2">one tmux session</text>
+<text x="1136" y="352" text-anchor="middle" font-size="13" fill="#9a9ea2">park, unpark, forget</text>
+<rect x="40" y="472" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="176" y="510" text-anchor="middle" font-size="15" fill="#e6e6e3">the desktop, read-only</text>
+<text x="176" y="532" text-anchor="middle" font-size="13" fill="#9a9ea2">window manager, tmux,</text>
+<text x="176" y="552" text-anchor="middle" font-size="13" fill="#9a9ea2">session files, process table</text>
+<rect x="360" y="472" width="272" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="496" y="510" text-anchor="middle" font-size="15" fill="#e6e6e3">tmux and the window manager</text>
+<text x="496" y="532" text-anchor="middle" font-size="13" fill="#9a9ea2">tmux commands</text>
+<text x="496" y="552" text-anchor="middle" font-size="13" fill="#9a9ea2">libwnck calls</text>
+<rect x="680" y="472" width="592" height="104" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="976" y="510" text-anchor="middle" font-size="15" fill="#e6e6e3">state files</text>
+<text x="976" y="532" text-anchor="middle" font-size="13" fill="#9a9ea2">save.json, save-tmux.txt, parked.json, names.json</text>
+<text x="976" y="552" text-anchor="middle" font-size="13" fill="#9a9ea2">each JSON file is written to a temp file, then renamed</text>
+<text x="40" y="632" font-size="13" fill="#9a9ea2">park.py and saverestore.py also run tmux commands themselves and call actions.py to open, move and close windows. Arrows show which way data moves.</text>
 </svg>
