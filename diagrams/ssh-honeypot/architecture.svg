@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 616" width="1280" height="616" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6b450"/></marker></defs>
+<rect width="1280" height="616" fill="#1d1f21"/>
+<rect x="24" y="48" width="1232" height="192" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="72" font-size="13" font-weight="600" fill="#9a9ea2">On AWS</text>
+<rect x="24" y="280" width="1232" height="256" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="304" font-size="13" font-weight="600" fill="#9a9ea2">On the laptop, offline</text>
+<path d="M320 152 H368" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M640 152 H688" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M928 152 H976" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1104 208 V344" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M976 392 H928" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M592 392 H544" fill="none" stroke="#e6b450" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<path d="M336 392 H288" fill="none" stroke="#e6b450" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<rect x="48" y="96" width="272" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="184" y="138" text-anchor="middle" font-size="15" fill="#e6e6e3">Cowrie container</text>
+<text x="184" y="160" text-anchor="middle" font-size="13" fill="#9a9ea2">cowrie/cowrie:3.1.8, unmodified</text>
+<text x="184" y="180" text-anchor="middle" font-size="13" fill="#9a9ea2">uid 999, no capabilities</text>
+<rect x="368" y="96" width="272" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="504" y="138" text-anchor="middle" font-size="15" fill="#e6e6e3">log files on the host</text>
+<text x="504" y="160" text-anchor="middle" font-size="13" fill="#9a9ea2">cowrie.json</text>
+<text x="504" y="180" text-anchor="middle" font-size="13" fill="#9a9ea2">TTY session logs</text>
+<rect x="688" y="96" width="240" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="808" y="138" text-anchor="middle" font-size="15" fill="#e6e6e3">systemd timer</text>
+<text x="808" y="160" text-anchor="middle" font-size="13" fill="#9a9ea2">aws s3 sync</text>
+<text x="808" y="180" text-anchor="middle" font-size="13" fill="#9a9ea2">every 15 min</text>
+<rect x="976" y="96" width="256" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1104" y="138" text-anchor="middle" font-size="15" fill="#e6e6e3">S3 bucket</text>
+<text x="1104" y="160" text-anchor="middle" font-size="13" fill="#9a9ea2">events/, tty/</text>
+<text x="1104" y="180" text-anchor="middle" font-size="13" fill="#9a9ea2">flowlogs/</text>
+<rect x="976" y="344" width="256" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1104" y="378" text-anchor="middle" font-size="15" fill="#e6e6e3">export.py</text>
+<text x="1104" y="400" text-anchor="middle" font-size="13" fill="#9a9ea2">copies the bucket to data/</text>
+<text x="1104" y="420" text-anchor="middle" font-size="13" fill="#9a9ea2">records each deploy's IPs</text>
+<rect x="592" y="344" width="336" height="96" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="760" y="378" text-anchor="middle" font-size="15" fill="#e6e6e3">load.py, ttylog.py, flows.py</text>
+<text x="760" y="400" text-anchor="middle" font-size="13" fill="#9a9ea2">sessions, timestamped TTY records,</text>
+<text x="760" y="420" text-anchor="middle" font-size="13" fill="#9a9ea2">port scans per source</text>
+<rect x="336" y="344" width="208" height="96" rx="10" fill="#25282b" stroke="#9a9ea2" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="440" y="378" text-anchor="middle" font-size="15" fill="#e6e6e3">not built yet</text>
+<text x="440" y="400" text-anchor="middle" font-size="13" fill="#9a9ea2">enrich, campaigns,</text>
+<text x="440" y="420" text-anchor="middle" font-size="13" fill="#9a9ea2">MITRE, actors</text>
+<rect x="48" y="344" width="240" height="96" rx="10" fill="#25282b" stroke="#9a9ea2" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="168" y="378" text-anchor="middle" font-size="15" fill="#e6e6e3">report.py</text>
+<text x="168" y="400" text-anchor="middle" font-size="13" fill="#9a9ea2">builder and scrub tested,</text>
+<text x="168" y="420" text-anchor="middle" font-size="13" fill="#9a9ea2">runs once these land</text>
+<text x="24" y="592" font-size="13" fill="#9a9ea2">Dashed: not run yet. The four modules have tests but no code, and report.py needs their output.</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 712" width="1280" height="712" font-family="Geist, ui-sans-serif, system-ui, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#e6b450"/></marker></defs>
+<rect width="1280" height="712" fill="#1d1f21"/>
+<rect x="24" y="48" width="280" height="416" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="72" font-size="13" font-weight="600" fill="#9a9ea2">Internet</text>
+<rect x="352" y="48" width="504" height="416" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="368" y="72" font-size="13" font-weight="600" fill="#9a9ea2">AWS: one VPC, one public subnet</text>
+<rect x="904" y="48" width="352" height="416" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="920" y="72" font-size="13" font-weight="600" fill="#9a9ea2">AWS services</text>
+<rect x="24" y="496" width="1232" height="152" rx="14" fill="none" stroke="#3a3e42" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="40" y="520" font-size="13" font-weight="600" fill="#9a9ea2">Operator's laptop</text>
+<path d="M280 152 H376" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M164 208 V398 Q164 408 174 408 H376" fill="none" stroke="#e6b450" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+<path d="M832 136 H928" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M604 232 V288" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M832 320 H928" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M832 408 H928" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<path d="M1080 432 V544" fill="none" stroke="#e6b450" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="48" y="96" width="232" height="112" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="164" y="138" text-anchor="middle" font-size="15" fill="#e6e6e3">attackers and scanners</text>
+<text x="164" y="160" text-anchor="middle" font-size="13" fill="#9a9ea2">any address</text>
+<text x="164" y="180" text-anchor="middle" font-size="13" fill="#9a9ea2">any port</text>
+<rect x="376" y="96" width="456" height="136" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="604" y="140" text-anchor="middle" font-size="15" fill="#e6e6e3">EC2 t3.micro</text>
+<text x="604" y="162" text-anchor="middle" font-size="13" fill="#9a9ea2">no key pair, sshd off, SSM only</text>
+<text x="604" y="182" text-anchor="middle" font-size="13" fill="#9a9ea2">Cowrie in Docker on tcp/22</text>
+<text x="604" y="202" text-anchor="middle" font-size="13" fill="#9a9ea2">container egress dropped</text>
+<rect x="376" y="288" width="456" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="604" y="316" text-anchor="middle" font-size="15" fill="#e6e6e3">S3 gateway endpoint</text>
+<text x="604" y="338" text-anchor="middle" font-size="13" fill="#9a9ea2">log sync stays inside AWS</text>
+<rect x="376" y="376" width="456" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="604" y="404" text-anchor="middle" font-size="15" fill="#e6e6e3">VPC flow logs</text>
+<text x="604" y="426" text-anchor="middle" font-size="13" fill="#9a9ea2">every port, 1-minute records</text>
+<rect x="928" y="96" width="304" height="80" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1080" y="132" text-anchor="middle" font-size="15" fill="#e6e6e3">SSM Session Manager</text>
+<text x="1080" y="154" text-anchor="middle" font-size="13" fill="#9a9ea2">operator access, no SSH</text>
+<rect x="928" y="208" width="304" height="64" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1080" y="236" text-anchor="middle" font-size="15" fill="#e6e6e3">AWS Budget</text>
+<text x="1080" y="258" text-anchor="middle" font-size="13" fill="#9a9ea2">email alerts against $5 a month</text>
+<rect x="928" y="304" width="304" height="128" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1080" y="344" text-anchor="middle" font-size="15" fill="#e6e6e3">S3 bucket</text>
+<text x="1080" y="366" text-anchor="middle" font-size="13" fill="#9a9ea2">events/, tty/, flowlogs/</text>
+<text x="1080" y="386" text-anchor="middle" font-size="13" fill="#9a9ea2">no public access</text>
+<text x="1080" y="406" text-anchor="middle" font-size="13" fill="#9a9ea2">TLS only</text>
+<rect x="848" y="544" width="384" height="80" rx="10" fill="#25282b" stroke="#3a3e42" stroke-width="1"/>
+<text x="1040" y="580" text-anchor="middle" font-size="15" fill="#e6e6e3">export.py</text>
+<text x="1040" y="602" text-anchor="middle" font-size="13" fill="#9a9ea2">copies the bucket, then analysis runs offline</text>
+<rect x="302" y="130" width="52" height="20" fill="#1d1f21"/>
+<text x="328" y="144" text-anchor="middle" font-size="12" fill="#9a9ea2">tcp/22</text>
+<rect x="198" y="386" width="144" height="20" fill="#1d1f21"/>
+<text x="270" y="400" text-anchor="middle" font-size="12" fill="#9a9ea2">every port, recorded</text>
+<rect x="851" y="114" width="58" height="20" fill="#1d1f21"/>
+<text x="880" y="128" text-anchor="middle" font-size="12" fill="#9a9ea2">tcp/443</text>
+<rect x="610" y="250" width="124" height="20" fill="#1d1f21"/>
+<text x="616" y="264" text-anchor="start" font-size="12" fill="#9a9ea2">sync every 15 min</text>
+<rect x="1048" y="474" width="65" height="20" fill="#1d1f21"/>
+<text x="1080" y="488" text-anchor="middle" font-size="12" fill="#9a9ea2">download</text>
+<text x="48" y="552" font-size="13" fill="#9a9ea2">The security group lets in tcp/22 only and lets out tcp/443 only.</text>
+<text x="48" y="572" font-size="13" fill="#9a9ea2">Packets to other ports are dropped, but the flow logs still record them.</text>
+<text x="48" y="592" font-size="13" fill="#9a9ea2">The operator reaches the instance through SSM, never SSH.</text>
+<text x="24" y="688" font-size="13" fill="#9a9ea2">Arrows show who opens the connection. The instance opens its own SSM and S3 connections, so nothing inbound is needed except tcp/22.</text>
+</svg>
